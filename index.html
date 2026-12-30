@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>In My Room</title>
+  <meta name="theme-color" content="#000000">
+  <meta name="description" content="Look around a moonlit room. Hold still to see through the dark. Use the arrows, drag on a touchscreen or move either stick.">
+  <link rel="icon" href="data:,">
+  <style>
+    html,body { margin:0; width:100%; height:100%; background:#000; overflow:hidden }
+    canvas { width:100%; height:100%; display:block; cursor:none; touch-action:none }
+    #error,noscript { position:fixed; inset:42% 10% auto; text-align:center; color:#bbb; font:18px/1.5 Georgia,serif }
+  </style>
+</head>
+<body>
+  <canvas id="world" aria-label="In bed. Look with either stick, the D-pad, arrow keys or a touch drag. Plus pauses. Hold minus for a second to restart. Hold still to see into the dark. Click for sound."></canvas>
+  <div id="error" role="alert" hidden></div>
+  <noscript>Enable JavaScript to open the room.</noscript>
+  <script src="opening.js"></script>
+</body>
+</html>
