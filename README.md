@@ -2,7 +2,9 @@
 
 [Play in your browser](https://royschwartz.github.io/play-in-my-room/)
 
-You're sitting up in bed. Watch a spot in the dark and the static spreads across it. Look up where the plaster meets the ceiling. Two black leaks creep down the walls over one to three minutes, then pool on the floorboards. Static can spread around the wet trails along dry surfaces.
+You're sitting up in bed. Hold still and static spreads across the surface you're watching. It starts immediately, reaches 1.6 metres in ten seconds and keeps creeping for another five minutes. Your view closes in to 2× after one minute and 4× after five. A turn pulls the view back out.
+
+Look up where the plaster meets the ceiling. Two black leaks creep down the walls over one to three minutes. On the floor they follow the cracks between boards. Static slows the goo a little. When the pools meet they join and eat away at the static. Wet wood blocks new growth.
 
 Look around with the **arrow keys**, **either controller stick**, or the **D-pad**. On a touchscreen, drag to turn and lift to hold still. Click or tap once for sound. A landscape screen works best.
 
