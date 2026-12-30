@@ -2,7 +2,7 @@
 
 [Play in your browser](https://royschwartz.github.io/play-in-my-room/)
 
-You're sitting up in bed. Watch a spot in the dark and the static spreads across it. Two leaks slowly pool on the floor. The black ooze interrupts your sight.
+You're sitting up in bed. Watch a spot in the dark and the static spreads across it. Look up where the plaster meets the ceiling. Two black leaks creep down the walls over one to three minutes, then pool on the floorboards. Static can spread around the wet trails along dry surfaces.
 
 Look around with the **arrow keys**, **either controller stick**, or the **D-pad**. On a touchscreen, drag to turn and lift to hold still. Click or tap once for sound. A landscape screen works best.
 
